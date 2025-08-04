@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Idea - EcoInnovate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>EcoInnovate</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ideas.html">Ideas</a></li>
+                <li><a href="submit-idea.html" class="active">Submit Idea</a></li>
+                <li><a href="collaborate.html">Collaborate</a></li>
+                <li><a href="pre-order.html">Pre-order</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Submit Your Eco-Friendly Idea</h2>
+            <p>Share your sustainable product concept with our community</p>
+        </section>
+ 
+        <input type="text" id="search-input" placeholder="Search ideas...">
+<button id="search-btn">🔍</button>
+<div class="ideas-grid">
+    <div class="idea-card">
+        <h4>Bamboo Water Bottle</h4>
+        <!-- other info -->
+    </div>
+    <!-- more idea-card divs -->
+</div>
+        <section class="submit-form">
+            <form id="idea-form">
+                <div class="form-group">
+                    <label for="idea-title">Idea Title</label>
+                    <input type="text" id="idea-title" name="idea-title" placeholder="Give your idea a clear, descriptive name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="idea-category">Category</label>
+                    <select id="idea-category" name="idea-category" required>
+                        <option value="">Select a category</option>
+                        <option value="home-kitchen">Home & Kitchen</option>
+                        <option value="personal-care">Personal Care</option>
+                        <option value="electronics">Electronics</option>
+                        <option value="fashion">Fashion</option>
+                        <option value="transportation">Transportation</option>
+                        <option value="food-beverage">Food & Beverage</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="idea-description">Description</label>
+                    <textarea id="idea-description" name="idea-description" rows="6" placeholder="Describe your eco-friendly product idea in detail. What problem does it solve? What materials would you use?" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="idea-benefits">Environmental Benefits</label>
+                    <textarea id="idea-benefits" name="idea-benefits" rows="4" placeholder="Explain how your product helps the environment. What makes it more sustainable than existing alternatives?" required></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group half-width">
+                        <label for="idea-tags">Tags</label>
+                        <input type="text" id="idea-tags" name="idea-tags" placeholder="e.g., plastic-free, renewable, biodegradable">
+                    </div>
+
+                    <div class="form-group half-width">
+                        <label for="idea-attachments">Attachments (Images, Sketches, Documents)</label>
+                        <input type="file" id="idea-attachments" name="idea-attachments" multiple>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="collaboration" value="open"> 
+                        Open to designer collaboration
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" name="prototype" value="help"> 
+                        I may need help creating a prototype
+                    </label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn btn-primary">Submit Idea</button>
+                    <button type="reset" class="btn btn-secondary">Clear Form</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="submission-tips">
+            <h3>Tips for a Great Submission</h3>
+            <ul>
+                <li>Be specific about the materials and how they're eco-friendly</li>
+                <li>Explain the problem your product solves</li>
+                <li>Include sketches or images if you have them</li>
+                <li>Consider the manufacturing and end-of-life cycle</li>
+                <li>Think about scalability and cost-effectiveness</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 EcoInnovate. Promoting sustainable innovation through community collaboration.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

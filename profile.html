@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Profile - EcoInnovate</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>EcoInnovate</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="ideas.html">Ideas</a></li>
+                <li><a href="submit-idea.html">Submit Idea</a></li>
+                <li><a href="collaborate.html">Collaborate</a></li>
+                <li><a href="pre-order.html">Pre-order</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="profile.html" class="active">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile-header">
+            <div class="profile-image">
+                <img src="https://placehold.co/150x150" alt="User Profile Picture">
+            </div>
+            <div class="profile-info">
+                <h2>EcoWarrior</h2>
+                <p class="profile-bio">Passionate about sustainable living and eco-friendly innovations. Designer and environmental advocate.</p>
+                <div class="profile-stats">
+                    <div class="stat">
+                        <span class="stat-value">42</span>
+                        <span class="stat-label">Ideas Submitted</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">287</span>
+                        <span class="stat-label">Votes Given</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">156</span>
+                        <span class="stat-label">Pre-orders</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">24</span>
+                        <span class="stat-label">Collaborations</span>
+                    </div>
+                </div>
+                <div class="profile-actions">
+                    <button class="btn">Edit Profile</button>
+                    <button class="btn btn-secondary">Share Profile</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="profile-tabs">
+            <button class="tab-btn active">My Ideas</button>
+            <button class="tab-btn">Voted Ideas</button>
+            <button class="tab-btn">Pre-orders</button>
+            <button class="tab-btn">Collaborations</button>
+            <button class="tab-btn">Activity</button>
+        </section>
+
+        <section class="profile-content">
+            <div class="content-section active" id="my-ideas">
+                <h3>My Submitted Ideas</h3>
+                <div class="ideas-list">
+                    <div class="idea-card">
+                        <h4>Bamboo Water Bottle</h4>
+                        <p>Eco-friendly water bottle made from sustainable bamboo with insulation.</p>
+                        <div class="idea-stats">
+                            <span>votes: 245</span>
+                            <span>comments: 32</span>
+                            <span>pre-orders: 78</span>
+                        </div>
+                        <div class="idea-status">
+                            <span>Status: In Development</span>
+                        </div>
+                    </div>
+
+                    <div class="idea-card">
+                        <h4>Compostable Cutlery Set</h4>
+                        <p>Eating utensils made from agricultural waste that compost in 30 days.</p>
+                        <div class="idea-stats">
+                            <span>votes: 178</span>
+                            <span>comments: 24</span>
+                            <span>pre-orders: 42</span>
+                        </div>
+                        <div class="idea-status">
+                            <span>Status: Prototyping</span>
+                        </div>
+                    </div>
+
+                    <div class="idea-card">
+                        <h4>Solar-Powered Water Purifier</h4>
+                        <p>Portable water purification device powered by solar energy for outdoor use.</p>
+                        <div class="idea-stats">
+                            <span>votes: 96</span>
+                            <span>comments: 18</span>
+                            <span>pre-orders: 0</span>
+                        </div>
+                        <div class="idea-status">
+                            <span>Status: Concept</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section" id="voted-ideas">
+                <h3>Ideas I've Voted For</h3>
+                <div class="ideas-list">
+                    <div class="idea-card">
+                        <h4>Solar Charger Case</h4>
+                        <p>Phone case with integrated solar panels for charging on the go.</p>
+                        <div class="idea-stats">
+                            <span>votes: 189</span>
+                            <span>comments: 28</span>
+                            <span>my-vote: 1</span>
+                        </div>
+                        <div class="idea-status">
+                            <span>Status: In Development</span>
+                        </div>
+                    </div>
+
+                    <div class="idea-card">
+                        <h4>Reusable Silicone Bags</h4>
+                        <p>Alternative to plastic bags for food storage made from food-grade silicone.</p>
+                        <div class="idea-stats">
+                            <span>votes: 156</span>
+                            <span>comments: 19</span>
+                            <span>my-vote: 1</span>
+                        </div>
+                        <div class="idea-status">
+                            <span>Status: Pre-order Available</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="profile-achievements">
+            <h3>Achievements</h3>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <div class="achievement-name">Top Innovator</div>
+                    <div class="achievement-desc">Submitted 10+ ideas</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🌱</div>
+                    <div class="achievement-name">Eco Champion</div>
+                    <div class="achievement-desc">Pre-ordered 5+ products</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🤝</div>
+                    <div class="achievement-name">Collaborator</div>
+                    <div class="achievement-desc">Participated in 5+ collaborations</div>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🗳️</div>
+                    <div class="achievement-name">Community Voter</div>
+                    <div class="achievement-desc">Voted on 50+ ideas</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 EcoInnovate. Promoting sustainable innovation through community collaboration.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
